@@ -1,9 +1,10 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-// Omit the trailing newline because every character counts toward the 140-character limit.
-const joke = "We automated rollbacks. A deploy now takes eleven seconds, including the ten where it gets to believe in itself.";
-const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+// No trailing newline: every character counts toward the 140-character limit.
+const LINE = 'Our billing system is documented in exactly one place: Gary. Gary retires Friday.';
 
-mkdirSync(outputDir, { recursive: true });
-writeFileSync(join(outputDir, 'entry.txt'), joke, 'utf8');
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+
+mkdirSync(outDir, { recursive: true });
+writeFileSync(join(outDir, 'entry.txt'), LINE, 'utf8');
