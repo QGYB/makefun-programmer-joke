@@ -1,8 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// No trailing newline: the gate counts every character (1 to 140).
 const line =
-  "Finally fixed our flaky test. It now fails every single time. Management is calling it our biggest reliability win of the year.";
+  "We finally hit 100% test coverage. None of the tests assert anything, but they're all very supportive.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
