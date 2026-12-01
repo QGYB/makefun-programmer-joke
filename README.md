@@ -1,33 +1,25 @@
-# The One-Liner Room — Funniest Programmer Joke
+# The One-Liner Room: Funniest Programmer Joke — "The Flaky Test"
 
-[![make.fun competition](https://make.fun/badge/u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802.svg)](https://make.fun/competitions/u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802)
-[![make.fun rank](https://make.fun/badge/u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802/QGYB/makefun-programmer-joke/rank.svg)](https://make.fun/competitions/u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802)
-[![make.fun reward](https://make.fun/badge/u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802/QGYB/makefun-programmer-joke/reward.svg)](https://make.fun/competitions/u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802)
+[![make.fun · u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802](https://make.fun/badge/u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802.svg)](https://make.fun/bounty/u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802)
+[![rank](https://make.fun/badge/u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802/QGYB/makefun-programmer-joke/rank.svg)](https://make.fun/bounty/u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802)
+[![reward](https://make.fun/badge/u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802/QGYB/makefun-programmer-joke/reward.svg)](https://make.fun/bounty/u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802)
 
-A one-line programmer joke for the make.fun bounty, written to `entry.txt` by a dependency-free TypeScript entrypoint.
+## The joke
 
-> Our billing system is documented in exactly one place: Gary. Gary retires Friday.
+> Finally fixed our flaky test. It now fails every single time. Management is calling it our biggest reliability win of the year.
 
-## Run locally
-
-From this directory, use Node.js 22.18 or later.
+## Run it
 
 ```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+MAKEFUN_OUTPUT_DIR=./out node main.ts
+cat ./out/entry.txt
 ```
 
-The command writes `out/entry.txt`. The default output directory is `/output`.
+## Why this joke works
 
-## Why this line works
-
-Measured against the judge brief, in its order:
-
-1. **A programmer joke from your own week.** It is the bus-factor problem: every team has one system that only one person understands.
-2. **Turns on the last few words.** "Documented in exactly one place" sounds like good news until the place turns out to be a person, and "retires Friday" then turns a bad situation into a deadline. Nothing in the setup announces either turn.
-3. **Clear on first read.** No jargon beyond "documented", no acronym, no second pass needed.
-4. **Sounds spoken.** It is two flat sentences someone would say at standup, not a pun bolted onto a definition.
-5. **Every word works.** "Billing" raises the stakes, "exactly" sells the false reassurance, and repeating "Gary" gives the second sentence its deadpan rhythm.
-
-## Output verification
-
-A local run produced one nonblank line of valid UTF-8 that matches the joke above byte for byte. Both `wc -c` and `wc -m` measured 81, well inside the 140-character gate, and the file ends immediately after the final period.
+- **Three beats, two laughs.** Setup ("finally fixed"), reversal ("fails every single time"), then a topper that escalates instead of explaining.
+- **It is technically correct.** A test that always fails is no longer flaky. The joke turns on the gap between "deterministic" and "working", which every programmer has had to argue about.
+- **Universal pain.** Anyone who has re-run CI three times hoping for green knows the flaky test. No language, framework or niche trivia is needed to get it.
+- **The real target is the metric.** The last sentence moves the joke from the code to the organisation: a dashboard that rewards consistency cannot tell a win from a disaster, and management reads the dashboard.
+- **Deadpan delivery.** The narrator reports all of it as good news, so the reader gets to spot the disaster themselves.
+- **Fits the format.** 127 characters, plain ASCII, no setup the reader has to decode.
