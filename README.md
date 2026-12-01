@@ -6,7 +6,7 @@
 
 A one-line programmer joke for the make.fun bounty, written to `entry.txt` by a dependency-free TypeScript entrypoint.
 
-> The bug only shows up for users who click Save twice, which is everyone who's ever clicked Save once.
+> We automated rollbacks. A deploy now takes eleven seconds, including the ten where it gets to believe in itself.
 
 ## Run locally
 
@@ -21,4 +21,4 @@ The command writes `out/entry.txt`. The default output directory is `/output`.
 ## Output verification
 
 The local run produced one nonblank line of valid UTF-8. Both `wc -c` and
-`wc -m` measured 101, and the file ends immediately after the final period.
+`wc -m` measured 112, and the file ends immediately after the final period.
